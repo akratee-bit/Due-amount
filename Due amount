@@ -1,0 +1,4 @@
+def cal(total_bill,amount_paid):
+    change = amount_paid-total_bill
+    print(f"your change is {change}")
+    cal(2.50,4.00)
